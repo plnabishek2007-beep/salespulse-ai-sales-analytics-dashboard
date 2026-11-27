@@ -1,0 +1,6 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>Register</title><link rel="stylesheet" th:href="@{/css/app.css}"></head>
+<body class="auth"><form class="auth-card" th:action="@{/register}" th:object="${user}" method="post"><h1>Create account</h1>
+<div class="field"><label>Name</label><input th:field="*{name}" required><span class="error" th:errors="*{name}"></span></div>
+<div class="field"><label>Email</label><input th:field="*{email}" type="email" required><span class="error" th:errors="*{email}"></span></div>
+<div class="field"><label>Password</label><input th:field="*{password}" type="password" required minlength="6"><span class="error" th:errors="*{password}"></span></div>
+<div class="field"><label>Department</label><input th:field="*{department}"></div><button class="btn" style="width:100%">Create account</button><p><a th:href="@{/login}">Back to login</a></p></form></body></html>

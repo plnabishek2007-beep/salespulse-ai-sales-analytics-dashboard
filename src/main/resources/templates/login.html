@@ -1,0 +1,5 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>Login - SalesPulse AI</title><link rel="stylesheet" th:href="@{/css/app.css}"></head>
+<body class="auth"><form class="auth-card" th:action="@{/login}" method="post"><h1>SalesPulse <span style="color:#2563eb">AI</span></h1><p>Sign in to your dashboard</p>
+<div th:if="${param.registered}" class="alert">Account created. Please sign in.</div><div th:if="${param.error}" class="error">Invalid email or password.</div>
+<div class="field"><label>Email</label><input name="username" type="email" required></div><div class="field"><label>Password</label><input name="password" type="password" required></div>
+<button class="btn" style="width:100%">Sign in</button><p>New here? <a th:href="@{/register}">Create account</a></p></form></body></html>
